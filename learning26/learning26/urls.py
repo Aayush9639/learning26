@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from django.urls import include
 from . import views
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -28,6 +30,8 @@ urlpatterns = [
     path("Shows/",views.shows),
     path("News/",views.news),
     path("recipe/",views.recipe),
-    path("cricket/",views.cricket)
+    path("cricket/",views.cricket),
+
+    path("student/",include ("student.urls"))
 ]
 
